@@ -4,7 +4,7 @@ min_version = "2026.11.1"
 go = "1.27.5"
 "go:golang.org/x/vuln/cmd/govulncheck" = "v1.11.0"
 golangci-lint = "2.16.0"
-lefthook = "2.3.2"
+lefthook = "2.3.3"
 "github:oxc-project/oxc" = { version = "0.83.0", version_prefix = "oxfmt_v", matching_regex = "^oxfmt-", rename_exe = "oxfmt" }
 zizmor = "1.33.1"
 
